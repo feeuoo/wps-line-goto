@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>行号跳转</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="panel">
+    <form id="line-form" novalidate>
+      <div class="input-shell">
+        <input id="line-number-1" class="line-number" name="lineNumber1" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" maxlength="9" placeholder="输入行号" aria-label="行号1" aria-describedby="status" autofocus />
+      </div>
+      <div class="input-shell">
+        <input id="line-number-2" class="line-number" name="lineNumber2" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" maxlength="9" placeholder="输入行号" aria-label="行号2" aria-describedby="status" />
+      </div>
+      <div class="input-shell">
+        <input id="line-number-3" class="line-number" name="lineNumber3" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" maxlength="9" placeholder="输入行号" aria-label="行号3" aria-describedby="status" />
+      </div>
+    </form>
+    <p id="status" class="status" role="status" aria-live="polite">正在读取行号…</p>
+    <span id="open-timer" class="open-timer" title="文档打开时长">00:00:00</span>
+  </main>
+
+  <script src="navigation.js"></script>
+  <script src="timer.js"></script>
+  <script src="taskpane.js"></script>
+</body>
+</html>

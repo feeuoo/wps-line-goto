@@ -1,0 +1,17 @@
+release/
+*.zip
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Local feedback captures and temporary previews
+compact-request.png
+status-bar-request.png
+tests/*.png
+tests/*-result.json
+tests/sandbox/
+tests/edge-profile/
+
+# Local-only experimental probes
+tests/taskpane-bottom-smoke.ps1

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>紧凑横栏预览</title>
+  <link rel="stylesheet" href="../addon/styles.css" />
+</head>
+<body>
+  <main class="panel">
+    <form id="line-form" novalidate>
+      <div class="input-shell"><input id="line-number-1" class="line-number" type="text" placeholder="输入行号" aria-label="行号1" aria-describedby="status" autofocus /></div>
+      <div class="input-shell"><input id="line-number-2" class="line-number" type="text" placeholder="输入行号" aria-label="行号2" aria-describedby="status" /></div>
+      <div class="input-shell"><input id="line-number-3" class="line-number" type="text" placeholder="输入行号" aria-label="行号3" aria-describedby="status" /></div>
+    </form>
+    <p id="status" class="status" role="status">正在读取行号…</p>
+    <span id="open-timer" class="open-timer" title="文档打开时长">00:00:00</span>
+  </main>
+  <script>
+    var openTimes = { "C:\\mock\\example.docx": Date.now() - 4210000 };
+    window.Application = {
+      PluginStorage: {
+        getItem: function () { return JSON.stringify(openTimes); },
+        setItem: function (key, value) { openTimes = JSON.parse(value); }
+      },
+      ActiveDocument: {
+        FullName: "C:\\mock\\example.docx",
+        ComputeStatistics: function () { return 645; }
+      },
+      Selection: {
+        Information: function () { return 1; },
+        GoTo: function () { return { Select: function () {} }; }
+      }
+    };
+  </script>
+  <script src="../addon/navigation.js"></script>
+  <script src="../addon/timer.js"></script>
+  <script src="../addon/taskpane.js"></script>
+</body>
+</html>

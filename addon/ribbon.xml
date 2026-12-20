@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customUI xmlns="http://schemas.microsoft.com/office/2006/01/customui" onLoad="OnAddinLoad">
+  <ribbon startFromScratch="false">
+    <tabs>
+      <tab id="WpsLineGotoTab" label="行号工具">
+        <group id="WpsLineGotoGroup" label="文档导航">
+          <button id="btnShowLineGoto"
+                  label="行号跳转"
+                  screentip="打开行号输入栏"
+                  supertip="在输入栏中输入正整数并按回车，立即跳转到当前文档的对应行。"
+                  getImage="GetImage"
+                  onAction="OnShowLineGoto" />
+        </group>
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>
