@@ -18,7 +18,7 @@
 
 ## 下载与安装
 
-1. 下载最新安装包：[WPS行号跳转_1.3.1.zip](https://github.com/feeuoo/wps-line-goto/releases/download/v1.3.1/WPS行号跳转_1.3.1.zip)。
+1. 下载最新安装包：[WPS行号跳转_1.3.1.zip](https://github.com/feeuoo/wps-line-goto/releases/download/v1.3.1/wps-line-goto-1.3.1.zip)。
 2. 解压安装包，完全退出 WPS 文字、表格和演示。
 3. 双击 `安装.bat`，无需管理员权限；安装器仅为当前 Windows 用户安装。
 4. 重新启动 WPS，打开一个文字文档。
